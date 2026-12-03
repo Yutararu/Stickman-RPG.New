@@ -1,0 +1,11 @@
+:root{--bg:#f2f2ef;--fg:#1c1c1c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171a;--fg:#e6e6e6}}
+:root[data-theme="dark"]{--bg:#15171a;--fg:#e6e6e6}
+html,body{background:#000;color:#ddd;overflow:hidden;margin:0;height:100%}
+body{margin:0;font-family:system-ui,"Hiragino Sans","Yu Gothic",sans-serif;text-align:center}
+canvas{position:fixed;inset:0;width:100%;height:100%;object-fit:contain;background:#000;touch-action:none;-webkit-user-select:none;user-select:none}
+p{font-size:12px;margin:6px 8px;line-height:1.6}
+#rot{display:none;position:fixed;inset:0;z-index:9;background:#050a14;color:#fff;flex-direction:column;align-items:center;justify-content:center;font:bold 18px system-ui,sans-serif}
+#rot .ph{width:56px;height:96px;border:4px solid #fff;border-radius:12px;margin-bottom:22px;animation:rt 2.4s infinite}
+@keyframes rt{0%,30%{transform:rotate(0)}60%,100%{transform:rotate(-90deg)}}
+@media (orientation:portrait) and (pointer:coarse){#rot{display:flex}}
