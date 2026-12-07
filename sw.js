@@ -1,5 +1,5 @@
 // 更新したら VERSION の数字を上げてください(端末の古いキャッシュが入れ替わります)
-const VERSION='linebreak-v9';
+const VERSION='linebreak-v10';
 const FILES=['./','./index.html','./style.css','./game.js','./lbkey.js','./manifest.json','./icons/icon-192.png','./icons/icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==VERSION).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
