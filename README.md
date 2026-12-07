@@ -4,7 +4,6 @@ HTML5 Canvas と JavaScript（ライブラリ不使用）で制作した、横�
 4つの役職と9種類の武器を切り替えながら、スキルツリーで技を解放し、全3ワールドの制覇を目指します。
 
 **プレイはこちら**: https://yutararu.github.io/Stickman-RPG.New/  
-（※GitHub Pages を有効にしている場合のURLです）
 
 ---
 
